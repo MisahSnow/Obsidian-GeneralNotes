@@ -39,3 +39,24 @@ Get conker live and reloaded recomp
 
 OpenCE Wii U
 https://github.com/Roastedd/OpenCE-WiiU/releases/tag/wiiu-rc1
+
+Wii u gamepad homebrew
+https://www.reddit.com/r/WiiUHacks/s/xh45XqxsWh
+
+Remain calm movie
+
+https://www.reddit.com/r/WiiUHomebrew/s/XojFvR5Aud
+
+https://xbased-emu.com/
+
+magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&dn=GTA6.Xbox.v1.0.2.1-CYBERLEEK&xl=223880932870&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce
+
+Here is a magnet I’m seeding right 
+
+Feb 5th physio Salem
+
+Check out Wii u OS ON PC
+
+https://www.celesketch.com/
+
+
